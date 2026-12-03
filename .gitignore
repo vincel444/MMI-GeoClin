@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Training outputs (models, logs, embeddings, experiment dirs)
+models/
+logs/
+OpenMax_*/
+run_*/
+*.pth
+*.npz
+*.log
+
+# Generated result tables / archives
+*_energy_mls.csv
+*_params.json
+*_geo_clinical*.csv
+*_noise.csv
+*_geometry.csv.gz
+*_geometry_auroc.csv
+*_sensitivity.csv
+*_openmax.csv
+*_summary.csv
+train_time.csv
+mmi_sweep_summary.csv
+*.tar.gz
+
+# ECG data (obtained separately, subject to its own license)
+data_szhou/
+*_szhou_all/
+*_label_all.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
